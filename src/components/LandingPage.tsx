@@ -94,7 +94,7 @@ export default function LandingPage() {
               <p className="mt-4 max-w-lg text-lg leading-relaxed text-slate-700">Bring your tasks, home projects, receipts and warranties together. Plan what’s next, remember what’s due, and share the work with your household.</p>
               <div className="mt-6 flex flex-wrap gap-3"><AppleDownloadLink /><DownloadLink /></div>
               <p className="mt-3 text-sm text-slate-600">Free to start · optional Premium subscription</p>
-              <p className="mt-3 max-w-lg text-sm leading-relaxed text-slate-700">Available on the App Store and Google Play, with clearer task dates, approval states and widget actions. New on iPhone, iPad and Android in version 1.1.4: choose Join my family, sign in with your own account and paste your invitation. An Owner reviews your request and chooses your access; joining adults do not need a separate subscription.</p>
+              <p className="mt-3 max-w-lg text-sm leading-relaxed text-slate-700">HomeFitly 1.1.7 is available on iPhone, iPad and Android. Add a person from Family, choose their access, and share a code they can copy on its own. Joining adults enter their code and name without creating an email account. Create and assign tasks in Tasks; keep points, approvals, rotations and people together in Family.</p>
               <a href="/help/#downloads" className={`mt-2 inline-flex min-h-11 items-center rounded text-sm font-medium text-brand-800 underline underline-offset-4 ${focus}`}>iPhone and iPad download help</a>
             </div>
             <AppPreview />
@@ -112,7 +112,7 @@ export default function LandingPage() {
               </div>
             ))}
           </div>
-          <p className="mt-5 max-w-3xl leading-relaxed text-slate-600">On iPhone, iPad and Android, multiple Owners can share full household access while one account manages the subscription. Admins manage shared Tasks and Family; Members participate without approval rights. Restricted child-phone connections are not open to new customers yet.</p>
+          <p className="mt-5 max-w-3xl leading-relaxed text-slate-600">On iPhone, iPad and Android, multiple Owners can share full household access while one account manages the subscription. New code-only Admin invitations give trusted adults full shared household access and task approval after an Owner confirms. Members see their progress and family activity on Home, their full task list in Tasks, and Settings, without private household records or approval rights. Restricted child-phone connections are not open to new customers yet.</p>
           <div className="mt-2 flex flex-wrap gap-x-6">
             <a href="/help/#family" className={`inline-flex min-h-11 items-center rounded font-semibold text-brand-800 underline underline-offset-4 ${focus}`}>Family access explained</a>
             <a href="/help/#widgets" className={`inline-flex min-h-11 items-center rounded font-semibold text-brand-800 underline underline-offset-4 ${focus}`}>Choose a widget</a>
