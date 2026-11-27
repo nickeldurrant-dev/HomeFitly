@@ -14,7 +14,7 @@ const features = [
 ];
 
 const steps = [
-  { title: 'Install and open HomeFitly', description: 'Choose Continue as Guest to start with records stored on this device.' },
+  { title: 'Start your home or join one', description: 'Start as a guest for your own home, or choose Join my family and enter the adult invitation code and your name.' },
   { title: 'Add one maintenance task', description: 'Choose an area of your home and start with a job you already do, like changing your air filter.' },
   { title: 'Choose when it repeats', description: 'Set a due date and reminder. Allow notifications on your device if you want reminder alerts.' },
 ];
@@ -62,8 +62,8 @@ function AppleDownloadLink() {
 function AppPreview() {
   return (
     <figure className="mx-auto w-full max-w-72">
-      <img src="/screenshots/home.png" width="1080" height="2400" alt="HomeFitly Home screen showing an air-filter task due today, warranty information and Family." className="h-auto w-full rounded-3xl border border-brand-200 shadow-lg shadow-brand-800/10" />
-      <figcaption className="mt-3 text-center text-sm text-slate-600">Actual Android app · example home records</figcaption>
+      <img src="/screenshots/owner-home-ios.png" width="1179" height="2556" alt="HomeFitly owner Home screen with home health, tasks due today and a warranty reminder." className="h-auto w-full rounded-3xl border border-brand-200 shadow-lg shadow-brand-800/10" />
+      <figcaption className="mt-3 text-center text-sm text-slate-600">Actual iPhone app · example home records</figcaption>
     </figure>
   );
 }
@@ -121,14 +121,14 @@ export default function LandingPage() {
 
         <section aria-labelledby="app-screens" className={`${container} pb-12 sm:pb-16`}>
           <h2 id="app-screens" className="text-3xl font-bold tracking-tight">Take a look inside</h2>
-          <p className="mt-3 text-slate-600">Actual Android screens from our Google Play listing, with example tasks and projects.</p>
+          <p className="mt-3 text-slate-600">Actual iPhone app screens with fictional example records. Layouts and available sections vary by platform and household access.</p>
           <div className="mx-auto mt-7 grid max-w-2xl grid-cols-2 items-start gap-4 sm:gap-8">
             {[
-              { file: 'tasks', title: 'Know what’s due', alt: 'HomeFitly Tasks with Today, Upcoming, Calendar and History views, and a task to replace the air filter.' },
-              { file: 'projects', title: 'Give your next idea a home', alt: 'HomeFitly Projects with Ideas, Planning, Active and Completed stages, and an entryway project idea.' },
+              { file: 'project-ios', title: 'Give your next idea a home', alt: 'HomeFitly project detail with a sample kitchen refresh, planning steps and optional quotes.' },
+              { file: 'warranty-ios', title: 'Keep the useful details together', alt: 'HomeFitly warranty detail with a sample dishwasher, coverage dates and a linked receipt.' },
             ].map(({ file, title, alt }) => (
               <figure key={file}>
-                <img src={`/screenshots/${file}.png`} width="1080" height="2400" loading="lazy" alt={alt} className="h-auto w-full rounded-2xl border border-brand-200" />
+                <img src={`/screenshots/${file}.png`} width="1179" height="2556" loading="lazy" alt={alt} className="h-auto w-full rounded-2xl border border-brand-200" />
                 <figcaption className="mt-3 font-semibold text-brand-800">{title}</figcaption>
               </figure>
             ))}
@@ -164,7 +164,7 @@ export default function LandingPage() {
             <h2 className="text-2xl font-bold">Download HomeFitly</h2>
             <p className="mt-3 max-w-2xl leading-relaxed text-slate-700">Get HomeFitly from the App Store in the United States or from Google Play. If you already have HomeFitly, update the existing installation to keep using your saved home records.</p>
             <div className="mt-4 flex flex-wrap gap-3"><AppleDownloadLink /><DownloadLink /></div>
-            <p className="mt-5 max-w-2xl text-sm leading-relaxed text-slate-600">HomeFitly is available for iPhone and iPad on the U.S. App Store. Existing testers can continue using TestFlight. <a href="/help/#downloads" className={`rounded font-semibold text-brand-800 underline underline-offset-4 ${focus}`}>Download help</a></p>
+            <p className="mt-5 max-w-2xl text-sm leading-relaxed text-slate-600">HomeFitly is available for iPhone and iPad on the U.S. App Store. Use the public store download for everyday installation. <a href="/help/#downloads" className={`rounded font-semibold text-brand-800 underline underline-offset-4 ${focus}`}>Download help</a></p>
           </div>
         </section>
       </main>
